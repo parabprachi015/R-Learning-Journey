@@ -1,0 +1,8 @@
+"0","fev_data <- here(""data/fev.csv"") |> "
+"0","  read_csv("
+"0","    col_names = TRUE,"
+"0","    na = c("""", ""NA"", ""missing""),"
+"0","    n_max = 10"
+"0","  )"
+"0",""
+"0","head(fev_data)"
